@@ -1,1 +1,2 @@
 Devido ao alto perigo que chuvas podem trazer em areas de risco como em Petrópolis um aplicativo que avisa dias com alta chance de chuva seria extremamente util.
+![](https://github.com/JoaoB195Ramos/Defini-o-de-demanda-de-desenvolvimento/blob/main/Petr%C3%B3polis%20chuva.jpg)
