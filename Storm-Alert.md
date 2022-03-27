@@ -9,6 +9,19 @@ O software StormAlert foi criado com o intuito de alertar a população sobre fo
 
 ![storm](https://i.imgur.com/o3N7eVD.png)
 
+ ### Levantamento de Requisitos
+
+*  Número do requisito;
+*  Descrição;
+*  Classificação;
+*  Dependências;
+*  Esforço;
+*  Relevância;
+*  Risco.
+
+
+![TG2](https://i.imgur.com/xCQGrxR.png)
+
 
 
 
