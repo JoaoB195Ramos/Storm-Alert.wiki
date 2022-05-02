@@ -39,7 +39,7 @@ O software StormAlert foi criado com o intuito de alertar a população sobre fo
 | Atores        | Usuário |
 | Sumário       | O usuário deve cadastrar no aplicativo e inserir ou ativar a localização | 
 | Pré-condição  | O usuário deve baixar o aplicativo | 
-| Pós-condição  | O usuário terá acesso aos alertas de riscos, como alertas personalizados. | 
+| Pós-condição  | O usuário terá acesso aos alertas de riscos, assim como alertas personalizados. | 
 
 
 ### Fluxo Principal
@@ -54,16 +54,22 @@ O software StormAlert foi criado com o intuito de alertar a população sobre fo
 |  |  | 
 
 
-### Fluxo Alternativo
+### Fluxo Alternativo : Usuário não permite sua localização.
 
 | | |
 | :-------- | :------- |
 | Ações do Ator | Ações do Sistema| 
-|  |  |
-|  |  |
-|  |  | 
-|  |  | 
-|  |  | 
+| 6. Usuário não permite a localização  | 7. O sistema reconhece, porém irá exibir alertas de uma região mais ampla |
+
+
+### Fluxo Alternativo : Usuário esqueceu as credenciais de login.
+
+| | |
+| :-------- | :------- |
+| Ações do Ator | Ações do Sistema| 
+| 6. Usuário possui uma conta, mas esqueceu a senha para login no aplicativo  | 7. O sistema reconhece, exibe uma opção de recuperar senha por e-mail cadastrado |
+| 8. Usuário deve confirmar nova senha pelo e-mail| 9. Sistema atualiza o banco de dados e permite acesso novamente ao usuário |
+
 
 
 
