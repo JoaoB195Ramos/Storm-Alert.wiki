@@ -58,7 +58,7 @@ O software StormAlert foi criado com o intuito de alertar a população sobre fo
 | 3. O usuário escolhe uma das opções  | 4. O sistema executa as opções e permite o acesso do usuário |
 |  | 5. O sistema pergunta a localização do usuário | 
 | 6. Usuário confirma | 7. O aplicativo armazena os dados, e exibe os alertas da região informada | 
-|  |  | 
+
 
 
 ### Fluxo Alternativo : Usuário não permite sua localização.
@@ -74,8 +74,8 @@ O software StormAlert foi criado com o intuito de alertar a população sobre fo
 | | |
 | :-------- | :------- |
 | Ações do Ator | Ações do Sistema| 
-| 6. Usuário possui uma conta, mas esqueceu a senha para login no aplicativo  | 7. O sistema reconhece, exibe uma opção de recuperar senha por e-mail cadastrado |
-| 8. Usuário deve confirmar nova senha pelo e-mail| 9. Sistema atualiza o banco de dados e permite acesso novamente ao usuário |
+| 3. Usuário possui uma conta, mas esqueceu a senha para login no aplicativo  | 3.1. O sistema reconhece, exibe uma opção de recuperar senha por e-mail cadastrado |
+| 3.2. Usuário deve confirmar nova senha pelo e-mail | 3.3. Sistema atualiza o banco de dados e permite acesso novamente ao usuário e retorna ao passo 4 
 
 
 
