@@ -29,6 +29,13 @@ O software StormAlert foi criado com o intuito de alertar a população sobre fo
 | 5          | Sistema permite ao usuário um mapa de chuva do Brasil/região pesquisada. | RF | Requisito dependente de 1. | Médio | Média | Baixo |
 | 6          | O usuário poderá customizar o alerta de perigo de chuva. | RF | Requisito dependente de 4. | Baixo | Baixa | Baixo |
 
+### Diagrama de Classes
+
+![calsses](https://i.imgur.com/NVBndtV.png)
+
+### Diagrama de Sequência 
+
+![seq](https://i.imgur.com/LRxZwtP.png)
 
 ### Especificação de caso de uso
 
