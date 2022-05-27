@@ -78,5 +78,12 @@ O software StormAlert foi criado com o intuito de alertar a população sobre fo
 | 3.2. Usuário deve confirmar nova senha pelo e-mail | 3.3. Sistema atualiza o banco de dados e permite acesso novamente ao usuário e retorna ao passo 4 
 
 
+### TG4-Testes.
 
-
+| | | | | | 
+| :--------: | :-------: | :-------: |:------:| :-----: | 
+| Valores de Medição| Saída esperada| valor medido |Valor de medição >0| Saída esperada | 
+| DOUBLE  | invalida| 2345678,9| 23,45| Ok| 
+| CHAR |invalida| "defghij" | "defga"| invalida| 
+| INT |OK| 234567 |2345 | invalida| 
+| FLOAT |invalida| 2.34567 |2.345 | invalida| 
